@@ -2,7 +2,7 @@ storage:
   type: sqlite
   path: /app/data/data.db
 web:
-  port: 8080
+  port: 3001
 endpoints:
   - name: NextChat (orkestr)
     group: 免费平台
