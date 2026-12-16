@@ -1,0 +1,36 @@
+storage:
+  type: sqlite
+  path: /app/data/data.db
+web:
+  port: 8080
+endpoints:
+  - name: NextChat (orkestr)
+    group: 免费平台
+    url: https://chatgpt-next-web-1.orkestr.run
+    interval: 5m
+    conditions:
+      - "[STATUS] < 400"
+  - name: Uppcoder 示例栈
+    group: 免费平台
+    url: https://an4jwap9-express-fuermosi0441-app.apps-6.websson.cloud
+    interval: 5m
+    conditions:
+      - "[STATUS] < 400"
+  - name: GoogieHost 主机
+    group: 免费平台
+    url: https://williamholmes.whf.bz
+    interval: 5m
+    conditions:
+      - "[STATUS] < 400"
+  - name: Whop 店铺站
+    group: 业务
+    url: https://license-to-sell-collection.whop.site
+    interval: 5m
+    conditions:
+      - "[STATUS] < 400"
+  - name: iOS 定位面板
+    group: 业务
+    url: https://ios-location-spoofer2.pages.dev
+    interval: 5m
+    conditions:
+      - "[STATUS] < 400"
