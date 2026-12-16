@@ -1,4 +1,4 @@
-FROM louislam/uptime-kuma:2-slim
-EXPOSE 3001
-
-
+FROM twinproduction/gatus:latest
+COPY config.yaml /config/config.yaml
+ENV GATUS_CONFIG_PATH=/config/config.yaml
+EXPOSE 8080
